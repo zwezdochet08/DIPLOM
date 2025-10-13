@@ -1,0 +1,233 @@
+<!--Туры-->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Туры</title>
+ <link rel="stylesheet" href="style.css">
+ <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+<!--Шапка-->
+<header>
+  <div class="logo">
+    <h1>Ветер странствий</h1>
+  </div>
+
+  <!--Мобильное меню-->
+  <button class="menu-toggle" id="menu-toggle" aria-label="Меню">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <!--Навигация-->
+  <nav>
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="gallery.html">Галерея</a></li>
+      <li><a href="tours.html" class="active">Туры</a></li>
+      <li><a href="services.html">Наши услуги</a></li>
+      <li><a href="blog.html">Блог</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!--Хлебные крошки-->
+<nav class="breadcrumb">
+  <a href="index.html">Главная</a> / <span>Туры</span>
+</nav>
+
+<!--Hero-блок-->
+<div class="hero hero--tours">
+  <div>
+    <h2 class="page-title">Подберём лучший тур для вас</h2>
+    <p class="page-subtitle">Мы поможем найти путешествие вашей мечты</p>
+  </div>
+</div>
+
+<!--Контент для сетки туров и фильтра-->
+<main class="tours-grid">
+
+  <!--Боковая панель фильтра-->
+  <div class="filter-column">
+    <details class="filter-details">
+      <summary class="filter-summary">☰ Фильтры</summary>
+      <div class="filters-content">
+        <form>
+
+          <!--Страны-->
+          <div class="filter-section">
+            <h3>📍 Страны и города</h3>
+            <div class="filter-content">
+              <label><input type="checkbox" /> Италия</label>
+              <label><input type="checkbox" /> Франция</label>
+              <label><input type="checkbox" /> Испания</label>
+              <label><input type="checkbox" /> Греция</label>
+              <label><input type="checkbox" /> Турция</label>
+            </div>
+          </div>
+
+          <!--Отели-->
+          <div class="filter-section">
+            <h3>🏨 Отели</h3>
+            <div class="filter-content">
+              <div class="stars-filter">
+                <label><input type="checkbox" /> ★★★★★</label>
+                <label><input type="checkbox" /> ★★★★</label>
+                <label><input type="checkbox" /> ★★★</label>
+                <label><input type="checkbox" /> ★★</label>
+              </div>
+              <div class="amenities">
+                <label><input type="checkbox" /> Бассейн</label>
+                <label><input type="checkbox" /> Wi-Fi</label>
+                <label><input type="checkbox" /> Завтрак</label>
+                <label><input type="checkbox" /> Парковка</label>
+              </div>
+            </div>
+          </div>
+
+          <!--Даты-->
+          <div class="filter-section">
+            <h3>📅 Даты поездки</h3>
+            <div class="filter-content">
+              <label class="date-label">
+                <span>Заезд</span>
+                <input type="date" />
+              </label>
+              <label class="date-label">
+                <span>Выезд</span>
+                <input type="date" />
+              </label>
+            </div>
+          </div>
+
+          <!--Количество гостей-->
+          <div class="filter-section">
+            <h3>👥 Количество гостей</h3>
+            <div class="filter-content">
+              <label>
+                Взрослые:
+                <select>
+                  <option>1</option>
+                  <option selected>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                </select>
+              </label>
+              <label>
+                Дети:
+                <select>
+                  <option selected>0</option>
+                  <option>1</option>
+                  <option>2</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <!--Фильтр: Цена за тур-->
+          <div class="filter-section">
+            <h3>💰 Цена за тур</h3>
+            <div class="price-filter">
+              <div class="price-labels">
+                <span>от 15 000 ₽</span>
+                <span>до 120 000 ₽</span>
+              </div>
+              <div class="price-slider">
+                <input type="range" min="0" max="100" value="20" />
+                <div class="slider-track"></div>
+                <div class="slider-fill" style="width: 20%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!--Кнопки управления-->
+          <div class="filter-actions">
+            <button type="button" class="btn apply">Применить</button>
+            <button type="reset" class="btn reset">Сбросить</button>
+          </div>
+        </form>
+      </div>
+    </details>
+  </div>
+
+  <!--Рим-->
+  <div class="tour-card">
+    <div class="card-img"><img src="images/images3/rome.jpg" alt="Рим — Вечный город" loading="lazy"></div>
+    <div class="card-body">
+      <h3>Рим — Вечный город</h3>
+      <p>7 дней • Италия</p>
+      <div class="card-meta">
+        <span class="price">от 42 000 ₽</span>
+        <span class="rating">★★★★★</span>
+      </div>
+    </div>
+  </div>
+
+  <!--Париж-->
+  <div class="tour-card">
+    <div class="card-img"><img src="images/images3/paris.jpg" alt="Париж" loading="lazy"></div>
+    <div class="card-body">
+      <h3>Париж — Город любви</h3>
+      <p>6 дней • Франция</p>
+      <div class="card-meta">
+        <span class="price">от 48 500 ₽</span>
+        <span class="rating">★★★★☆</span>
+      </div>
+    </div>
+  </div>
+
+  <!--Барселона-->
+  <div class="tour-card">
+    <div class="card-img"><img src="images/images3/barcelona.jpg" alt="Барселона" loading="lazy"></div>
+    <div class="card-body">
+      <h3>Барселона — Архитектура Гауди</h3>
+      <p>5 дней • Испания</p>
+      <div class="card-meta">
+        <span class="price">от 39 900 ₽</span>
+        <span class="rating">★★★★★</span>
+      </div>
+    </div>
+  </div>
+
+  <!--Санторини-->
+  <div class="tour-card">
+    <div class="card-img"><img src="images/images3/santorini.jpg" alt="Санторини" loading="lazy"></div>
+    <div class="card-body">
+      <h3>Санторини — Остров мечты</h3>
+      <p>8 дней • Греция</p>
+      <div class="card-meta">
+        <span class="price">от 65 000 ₽</span>
+        <span class="rating">★★★★★</span>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!--Футер-->
+<footer>
+  <p>&copy; 2025 Туристическая компания «Ветер странствий»</p>
+  <p>Email: info@tourcompany.ru | Тел: +7 123 456-78-90</p>
+
+  <!-- Социальные сети -->
+  <div class="socials">
+    <a href="contacts.html" class="whatsapp" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+    <a href="contacts.html" class="viber" title="Viber"><i class="bi bi-telephone-fill"></i></a>
+    <a href="contacts.html" class="telegram" title="Telegram"><i class="bi bi-telegram"></i></a>
+  </div>
+</footer>
+
+<!--Скрипт-->
+<script src="tur.js"></script>
+
+<!--Кнопка темы-->
+<button class="theme-toggle-icon-only" id="theme-toggle">🌓</button>
+
+</body>
+</html>
